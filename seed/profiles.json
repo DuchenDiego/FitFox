@@ -1,0 +1,172 @@
+{
+ "version": 1,
+ "conditions": [
+  {
+   "code": "hemorroides",
+   "name_es": "Hemorroides",
+   "name_en": "Hemorrhoids",
+   "description_es": "Las guías recomiendan sobre todo comer más fibra (de forma gradual) y beber suficiente líquido para que las deposiciones sean blandas, y no abusar de alimentos con poca o ninguna fibra. Esta información es orientativa y no reemplaza la indicación de un médico.",
+   "description_en": "Guidelines mainly recommend eating more fibre (increased gradually) and drinking enough fluid so stools stay soft, and not overdoing foods with little or no fibre. This is general guidance, not a substitute for medical advice."
+  }
+ ],
+ "profiles": [
+  {
+   "name": "Brad",
+   "kcal_target": 2000,
+   "protein_target": 120,
+   "fiber_target": 28,
+   "notes": "",
+   "conditions": [
+    "hemorroides"
+   ],
+   "limits": [
+    {
+     "kind": "fiber_min_daily",
+     "level": "favor",
+     "min_g_day": 28,
+     "estimate": false,
+     "message_es": "Fibra mínima diaria: 28 g (14 g por cada 1.000 kcal en una dieta de 2.000 kcal). Auméntala de a poco y acompáñala con líquidos.",
+     "message_en": "Daily fibre minimum: 28 g (14 g per 1,000 kcal on a 2,000 kcal diet). Increase it gradually and drink fluids with it.",
+     "title": "NIDDK – Eating, Diet, & Nutrition for Hemorrhoids",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "fiber_low_serving",
+     "level": "limit",
+     "threshold": 2,
+     "estimate": true,
+     "message_es": "Plato bajo en fibra (menos de 2 g por porción). Las guías piden no abusar de alimentos con poca fibra; acompáñalo con verduras, frutas o legumbres.",
+     "message_en": "Low-fibre dish (under 2 g per serving). Guidelines advise not overdoing low-fibre foods; pair it with vegetables, fruit or legumes.",
+     "title": "NIDDK – Eating, Diet, & Nutrition for Hemorrhoids",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "fiber_high_serving",
+     "level": "favor",
+     "threshold": 5,
+     "estimate": true,
+     "message_es": "Buena fuente de fibra (5 g o más por porción).",
+     "message_en": "Good source of fibre (5 g or more per serving).",
+     "title": "NIDDK – Eating, Diet, & Nutrition for Hemorrhoids",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "tag",
+     "tag": "embutido",
+     "level": "limit",
+     "max_g_serving": 50,
+     "estimate": true,
+     "message_es": "Embutidos y carnes procesadas: alimentos procesados con poca fibra. Límite orientativo: 50 g por porción.",
+     "message_en": "Processed meats: processed foods with little fibre. Suggested limit: 50 g per serving.",
+     "title": "NIDDK – Eating, Diet, & Nutrition for Hemorrhoids",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "tag",
+     "tag": "queso",
+     "level": "limit",
+     "max_g_serving": 40,
+     "estimate": true,
+     "message_es": "Queso: el NIDDK lo menciona entre los alimentos con poca fibra que conviene no abusar. Límite orientativo: 40 g por porción.",
+     "message_en": "Cheese: NIDDK lists it among low-fibre foods not to overdo. Suggested limit: 40 g per serving.",
+     "title": "NIDDK – Eating, Diet, & Nutrition for Hemorrhoids",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "tag",
+     "tag": "carne",
+     "level": "limit",
+     "max_g_serving": 150,
+     "estimate": true,
+     "message_es": "Carne: no aporta fibra y el NIDDK la incluye entre los alimentos a no abusar. Límite orientativo: 150 g por porción.",
+     "message_en": "Meat: has no fibre and NIDDK lists it among foods not to overdo. Suggested limit: 150 g per serving.",
+     "title": "NIDDK – Eating, Diet, & Nutrition for Hemorrhoids",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "tag",
+     "tag": "frito",
+     "level": "limit",
+     "estimate": false,
+     "message_es": "Frituras: suelen ser bajas en fibra (el NIDDK menciona papas fritas de bolsa y comida rápida).",
+     "message_en": "Fried foods: usually low in fibre (NIDDK mentions chips and fast food).",
+     "title": "NIDDK – Eating, Diet, & Nutrition for Hemorrhoids",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "tag",
+     "tag": "comida_rapida",
+     "level": "limit",
+     "estimate": false,
+     "message_es": "Comida rápida: el NIDDK la menciona entre los alimentos con poca fibra a limitar.",
+     "message_en": "Fast food: NIDDK lists it among low-fibre foods to limit.",
+     "title": "NIDDK – Eating, Diet, & Nutrition for Hemorrhoids",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "tag",
+     "tag": "snack_frito",
+     "level": "limit",
+     "estimate": false,
+     "message_es": "Papas fritas de bolsa y snacks similares: poca fibra (NIDDK).",
+     "message_en": "Chips and similar snacks: little fibre (NIDDK).",
+     "title": "NIDDK – Eating, Diet, & Nutrition for Hemorrhoids",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "tag",
+     "tag": "helado",
+     "level": "limit",
+     "estimate": false,
+     "message_es": "Helado: el NIDDK lo menciona entre los alimentos con poca fibra a limitar.",
+     "message_en": "Ice cream: NIDDK lists it among low-fibre foods to limit.",
+     "title": "NIDDK – Eating, Diet, & Nutrition for Hemorrhoids",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "tag",
+     "tag": "alcohol",
+     "level": "limit",
+     "estimate": false,
+     "message_es": "Alcohol: el NHS recomienda reducirlo para evitar el estreñimiento.",
+     "message_en": "Alcohol: the NHS advises cutting down to avoid constipation.",
+     "title": "NHS – Piles (haemorrhoids)",
+     "url": "https://www.nhs.uk/conditions/piles-haemorrhoids/",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "tag",
+     "tag": "cafeina",
+     "level": "limit",
+     "estimate": false,
+     "message_es": "Cafeína (café, té, cola): el NHS recomienda reducirla para evitar el estreñimiento.",
+     "message_en": "Caffeine (coffee, tea, cola): the NHS advises cutting down to avoid constipation.",
+     "title": "NHS – Piles (haemorrhoids)",
+     "url": "https://www.nhs.uk/conditions/piles-haemorrhoids/",
+     "condition": "hemorroides"
+    },
+    {
+     "kind": "tag",
+     "tag": "picante",
+     "level": "limit",
+     "estimate": false,
+     "message_es": "Picante: evidencia mixta. Un ensayo clínico no encontró que el ají empeore los síntomas, pero si te causa ardor o molestia, evítalo durante los brotes.",
+     "message_en": "Spicy food: mixed evidence. A clinical trial found chili did not worsen symptoms, but if it causes burning or discomfort, avoid it during flare-ups.",
+     "title": "Altomare et al., Dis Colon Rectum 2006 (ensayo clínico: ají y síntomas hemorroidales)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16708161/",
+     "condition": "hemorroides"
+    }
+   ]
+  }
+ ]
+}

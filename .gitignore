@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Your food log and photos. Never commit.
+data/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Test screenshots and logs
+tests/output/
+tests/output-*.log
+__pycache__/

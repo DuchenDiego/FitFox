@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: #0c0a09;
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hide number input spinners; the phone keyboard is the input. */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Confirmation screen is open. */
+body[data-overlay] {
+  overflow: hidden;
+}
+body[data-overlay] > nav {
+  display: none;
+}
